@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
+| [3925-concatenate-array-with-reverse](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
 |  |
 | ------- |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/2460-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3360-stone-removal-game) |
+| [3925-concatenate-array-with-reverse](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
 | ------- |
