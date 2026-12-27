@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/2460-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/sameermansuri09898/Leetcode-Submission/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
